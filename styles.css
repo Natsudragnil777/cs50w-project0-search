@@ -1,0 +1,69 @@
+.links{
+   display: flex;
+   justify-content: flex-end;
+   gap: 25px;
+
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
+
+a:visited{
+    color: blueviolet;
+}
+
+a:hover{
+    color: rgb(35, 224, 35);
+}
+
+#google{
+    display: flex;
+    justify-content: center;
+    font-size: 80px;
+    font-family: Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-bottom: 30px;
+}
+
+.form-container{
+    display: flex;
+    justify-content: center;
+
+}
+
+.search-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 60%;
+    gap: 10px;
+    
+}
+
+.box1{
+    width: 100%;
+    height: 35px;
+    border: 2px solid black;
+    border-radius: 20px;
+    margin-bottom: 10px;
+    background-color: rgb(234, 234, 234);
+
+}
+
+
+.button-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap:300px;
+}
+
+.button-container > input{
+  border: 2px solid black;
+  height: 30px;
+  background-color: rgb(234, 234, 234);
+}
+
